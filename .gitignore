@@ -4,6 +4,7 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 .env
+*.db
 DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
